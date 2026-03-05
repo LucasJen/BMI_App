@@ -1,0 +1,16 @@
+{
+  "name": "bim_app",
+  "version": "1.0.0",
+  "description": "Web server to calculate BMI values.",
+  "license": "ISC",
+  "author": "Lucas",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^4.22.1",
+    "hbs": "^4.2.0"
+  }
+}
