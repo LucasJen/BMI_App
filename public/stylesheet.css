@@ -1,0 +1,14 @@
+body {
+    background-color: lightgreen;
+}
+
+h1, h2 {
+    font-weight: bold;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    max-width: 300px;
+}

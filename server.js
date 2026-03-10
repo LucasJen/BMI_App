@@ -7,7 +7,7 @@ const app = express()
 app.set('views', path.join(__dirname, 'views'))
 app.set('view engine', 'hbs')
 app.use('/', bmiRouter)
-
+app.use(express.static('public'))
 // TODO set up HBS
 
 let server = app.listen(3000, function() {
